@@ -6,3 +6,7 @@
 - boxe thaï
 - kendo
 - budo
+- systema
+- kinomichi
+- tai chi chuan
+
