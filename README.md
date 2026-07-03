@@ -1,6 +1,5 @@
-- Fruits
-- Voitures
-- Sandwich
-- Jeux
-- Films
-- Sports
+- aïkido
+- judo
+- karate
+- taekwondo
+
