@@ -6,3 +6,5 @@
 - boxe thaï
 - kendo
 - budo
+- iaido
+- aïkibudo
