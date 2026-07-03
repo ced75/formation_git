@@ -4,3 +4,5 @@
 - taekwondo
 - jiu jistu
 - boxe thaï
+- kendo
+- budo
