@@ -2,4 +2,5 @@
 - judo
 - karate
 - taekwondo
-
+- jiu jistu
+- boxe thaï
