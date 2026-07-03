@@ -8,3 +8,6 @@
 - budo
 - iaido
 - aïkibudo
+- systema
+- kinomichi
+- tai chi chuan
